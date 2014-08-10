@@ -17,7 +17,7 @@ There's a folder in `Src/` and a .csproj file for each of these bullet points.
 * [[Baadia]]: Drawing program for making boxes and arrows diagrams (very incomplete)
 * [[Loyc Expression Language]]: Hypothetical future language
 * [[Enhanced C#]]: Enhanced C# compiler (barely started)
-* [[LoycCore]](https://github.com/qwertie/LoycCore/wiki) projects (Loyc.Essentials, Loyc.Collections, Loyc.Utilities, Loyc.Syntax)
+* [LoycCore](https://github.com/qwertie/LoycCore/wiki) projects (Loyc.Essentials, Loyc.Collections, Loyc.Utilities, Loyc.Syntax)
 
 ## Other links
 

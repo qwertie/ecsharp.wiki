@@ -5,4 +5,4 @@ This project will implement Enhanced C#. You may find my design documents intere
 - **EC# for language pundits.txt**: a long, detailed overview of EC# 2 that tries to explain my thought processes and design ideas in a well-structured and accessible way.
 - **EC# for normal people.txt**: an overview of EC# 2 that explains the language in terms of new features that are useful for ordinary developers.
 
-The printer ([LNode](Loyc trees)-to-text) and the majority of the parser (text-to-LNodes) are complete. Both are used by [LLLPG]. There is no compiler yet.
+The printer ([LNode](https://github.com/qwertie/LoycCore/wiki/Loyc-trees)-to-text) and the majority of the parser (text-to-LNodes) are complete. Both are used by [LLLPG]. There is no compiler yet.

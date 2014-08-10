@@ -5,7 +5,7 @@ This is the Wiki for http://Loyc.net. I haven't quite decided which things shoul
 ## Important concepts
 
 - [Loyc trees](https://github.com/qwertie/LoycCore/wiki/Loyc-trees)
-- [Loyc Expression Syntax]   (LES)
+- [Loyc Expression Syntax] (LES)
 - [Standard Imperative Language]
 
 ## Project list ##
@@ -17,7 +17,7 @@ There's a folder in `Src/` and a .csproj file for each of these bullet points.
 * [Baadia]: Drawing program for making boxes and arrows diagrams (very incomplete)
 * [LEL]: Loyc expression language compiler (barely started)
 * [Ecs]: Enhanced C# compiler (barely started)
-* [LoycCore](https://github.com/qwertie/LoycCore/wiki) projects (Loyc.Essentials, Loyc.Collections, Loyc.
+* [LoycCore](https://github.com/qwertie/LoycCore/wiki) projects (Loyc.Essentials, Loyc.Collections, Loyc.Utilities, Loyc.Syntax)
 
 ## Other links
 

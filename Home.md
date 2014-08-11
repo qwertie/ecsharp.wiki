@@ -5,7 +5,7 @@ This is the Wiki for http://Loyc.net. I haven't quite decided which things shoul
 ## Important concepts
 
 - [Loyc trees](https://github.com/qwertie/LoycCore/wiki/Loyc-trees)
-- [[Loyc Expression Syntax]] or LES
+- [Loyc Expression Syntax](https://github.com/qwertie/LoycCore/wiki/Loyc-Expression-Syntax) or LES
 - [[Standard Imperative Language]] or SIL
 
 ## Project list ##

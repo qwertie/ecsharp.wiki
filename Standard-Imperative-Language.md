@@ -8,7 +8,7 @@ I believe SIL will actually have to be a whole family of similar languages rathe
 - Convert SIL<+closures> to SIL<-closures>
 - Convert SIL<-closures> to target language
 
-The target language, by the way, could be a higher-level language, like EC- or C++, or a lower-level language, like CIL a.k.a. MSIL.
+The target language, by the way, could be a higher-level language, like EC# or C++, or a lower-level language, like CIL a.k.a. MSIL.
 
 Of course, it is not necessary to go in the reverse direction--to _create_ closures in the target language when the source language does not have them--but perhaps heuristics could be designed and built to detect cases where a function "should" be an anonymous function and convert it.
 
@@ -42,7 +42,7 @@ Hopefully this doesn't mean SIL won't be useful for dynamically-typed languages;
 
 Note: I recently learned about [http://julialang.org/ Julia] which is an insightful re-imagining of what a dynamic language should be. Although fairly dynamic, it is designed specifically for high performance (albeit with high memory usage) and also offers some degree of static typing. I look forward to using Julia some time soon, and I look forward to learning about how well its new paradigm works in practice.
 
-I'm planning to use [[Ecs|EC#]] as a starting point for the semantics of SIL. This means that SIL will use the rules of EC- when there is no reason _not_ to use those rules (it should be noted that some limitations remain in EC- that were inherited from C#, and I'll try to avoid all flaws that I am aware of). This will be another source of bias, but I hope it will also be a source of strength. Many programmers are already familiar with C- or Java, and since EC- is just C- with design tweaks and extra features, people that know C- or Java should easily grasp SIL. By anchoring SIL's "defaults" to one language, newcomers can have some idea what to expect from it. This should promote participation, avoid confusion, and accelerate development. Please note that the semantics of EC- itself are not entirely defined yet, and I am open to your ideas.
+I'm planning to use [[Ecs|EC#]] as a starting point for the semantics of SIL. This means that SIL will use the rules of EC# when there is no reason _not_ to use those rules (it should be noted that some limitations remain in EC# that were inherited from C#, and I'll try to avoid all flaws that I am aware of). This will be another source of bias, but I hope it will also be a source of strength. Many programmers are already familiar with C- or Java, and since EC# is just C# with design tweaks and extra features, people that know C- or Java should easily grasp SIL. By anchoring SIL's "defaults" to one language, newcomers can have some idea what to expect from it. This should promote participation, avoid confusion, and accelerate development. Please note that the semantics of EC# itself are not entirely defined yet, and I am open to your ideas.
 
 ## SIL's type system ##
 

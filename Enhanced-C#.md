@@ -7,4 +7,4 @@ This project will implement Enhanced C#. You may find my design documents intere
 
 The printer ([LNode](https://github.com/qwertie/LoycCore/wiki/Loyc-trees)-to-text) and the majority of the parser (text-to-LNodes) are complete.
 
-Enhanced C# is the input (and output) language of the [LLLPG](http://www.codeproject.com/Articles/664785/A-New-Parser-Generator-for-Csharp) parser generator. There is no EC# compiler yet.
+Enhanced C# is the standard input (and output) language of the [LLLPG](http://www.codeproject.com/Articles/664785/A-New-Parser-Generator-for-Csharp) parser generator. There is no EC# compiler yet.

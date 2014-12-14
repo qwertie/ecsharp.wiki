@@ -2,7 +2,7 @@ LEL is a potential future project for giving semantics to LES. That is, unlike m
 
 ## LeMP ##
 
-LeMP stands for Lexical Macro Processor and has evolved into a rather separate idea from LES, LEL and even Enhanced C#. It behaves essentially like the lexical macro processor in LISP languages, but it (currently) requires you to compile the macros in advance in their own assembly using (e.g.) the plain C# compiler. As an example, here is a simple macro that converts any expression into a string at compile-time (which could be useful as part of  something larger, such as a macro that implements `INotifyPropertyChanged` for you)
+LeMP stands for Lexical Macro Processor and has evolved into a rather separate idea from LES, LEL and even Enhanced C#. It behaves essentially like the lexical macro processor in LISP languages, but it (currently) requires you to compile the macros in advance in their own assembly using (e.g.) the plain C# compiler. As an example, here is a simple macro that converts any expression into a string at compile-time (which could be useful as part of  something larger, such as a macro that implements [`INotifyPropertyChanged`](http://msdn.microsoft.com/en-us/library/system.componentmodel.inotifypropertychanged) for you)
 
 	[ContainsMacros]
 	public partial class StandardMacros 

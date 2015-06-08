@@ -7,9 +7,9 @@ LeMP stands for Lexical Macro Processor and has evolved into a rather separate i
 	[ContainsMacros]
 	public partial class StandardMacros 
 	{
-		[SimpleMacro(@"nameof(id_or_expr)", 
+		[LexicalMacro(@"nameof(id_or_expr)", 
 		 "Converts an expression to a string (note: original formatting is not preserved)")]
-		public static LNode nameof(LNode nameof, IMessageSink sink)
+		public static LNode nameof(LNode nameof, IMacroContext sink)
 		{
 			if (nameof.ArgCount != 1)
 				return null;
@@ -24,6 +24,8 @@ Note: I am in the process of developing a set of standard macros so that most us
 While developing LLLPG, I started by creating something _extremely_ simple and modest, a very simple macro language that compiles down to C#. I originally called this "micro-LEL", and I used it to bootstrap the parser generator, [LLLPG](http://www.codeproject.com/Articles/664785/A-New-Parser-Generator-for-Csharp), by enabling me to input a grammar into it. However, "micro-LEL" did not seem like an appropriate name because it is not descriptive and may not closely resemble whatever I finally create and call "LEL".
 
 I decided to rename micro-LEL to LeMP (Lexical Macro Processor), which more correctly describes what it is: a fancy preprocessor. When I completed the Enhanced C# parser, I also used LeMP to process the EC# code. Thus LeMP was no longer a layer built on top of LES, but rather something syntax-independent. So one can refer to LeMP-on-top-of-LES as LeMP-LES and LeMP-on-top-of-EC# as LeMP-EC#. As of January 2015, "Enhanced C#" really refers to the EC# parser plus LeMP. The only people using Enhanced C# right now are those using LLLPG.
+
+Update: I published an [article about LeMP](http://www.codeproject.com/Articles/995264/Avoid-tedious-coding-with-LeMP-Part).
 
 ## LEL ##
 

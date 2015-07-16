@@ -1,18 +1,20 @@
 ## LeMP: Lexical Macro Processor ##
 
+Update: I published an article about [LeMP integrated with C#](http://www.codeproject.com/Articles/995264/Avoid-tedious-coding-with-LeMP-Part).
+
 LeMP has evolved into a rather separate idea from [LES](https://github.com/qwertie/LoycCore/wiki/Loyc-Expression-Syntax) and Enhanced C#. It behaves essentially like the lexical macro processor in LISP languages, but it (currently) requires you to compile the macros in advance in their own assembly using (e.g.) the plain C# compiler. As an example, here is a simple macro that converts any expression into a string at compile-time (which could be useful as part of  something larger, such as a macro that implements [`INotifyPropertyChanged`](http://msdn.microsoft.com/en-us/library/system.componentmodel.inotifypropertychanged) for you)
 
 	[ContainsMacros]
 	public partial class StandardMacros 
 	{
-		[LexicalMacro(@"nameof(id_or_expr)", 
+		[LexicalMacro(@"stringify(id_or_expr)", 
 		 "Converts an expression to a string (note: original formatting is not preserved)")]
-		public static LNode nameof(LNode nameof, IMacroContext sink)
+		public static LNode stringify(LNode node, IMacroContext sink)
 		{
-			if (nameof.ArgCount != 1)
+			if (node.ArgCount != 1)
 				return null;
 			// Use the syntax of the current programming language, whatever that may be
-			return F.Literal(ParsingService.Current.Print(nameof.Args[0], sink, ParsingService.Exprs));
+			return F.Literal(ParsingService.Current.Print(node.Args[0], sink, ParsingService.Exprs));
 		}
 		static LNodeFactory F = new LNodeFactory(new EmptySourceFile("StandardMacros.cs"));
 	}
@@ -23,4 +25,3 @@ While developing LLLPG, I started by creating something _extremely_ simple and m
 
 I decided to rename micro-LEL to LeMP (Lexical Macro Processor), which more correctly describes what it is: a fancy preprocessor. When I completed the Enhanced C# parser, I also used LeMP to process the EC# code. Thus LeMP was no longer a layer built on top of LES, but rather something syntax-independent. So one can refer to LeMP-on-top-of-LES as LeMP-LES and LeMP-on-top-of-EC# as LeMP-EC#. As of January 2015, "Enhanced C#" really refers to the EC# parser plus LeMP. The only people using Enhanced C# right now are those using LLLPG.
 
-Update: I published an [article about LeMP](http://www.codeproject.com/Articles/995264/Avoid-tedious-coding-with-LeMP-Part).

@@ -4,9 +4,9 @@
 
 I believe SIL will actually have to be a whole family of similar languages rather than one language; you can think of SIL as a parameterized template: `SIL<feature1, feature2, ...>`. Each optional feature is a concept that exists in some languages but not others; a good example is closures. Some languages have anonymous inner functions (closures) while others do not. When converting between two languages that both support closures, the SIL can include closures. But when converting from a language that has closures to one that doesn't, the process takes three steps:
 
-- Convert source language to SIL<+closures>
-- Convert SIL<+closures> to SIL<-closures>
-- Convert SIL<-closures> to target language
+- Convert source language to `SIL<+closures>`
+- Convert `SIL<+closures>` to `SIL<-closures>`
+- Convert `SIL<-closures>` to target language
 
 The target language, by the way, could be a higher-level language, like EC# or C++, or a lower-level language, like CIL a.k.a. MSIL.
 
@@ -40,9 +40,9 @@ Another obvious bias is that SIL (and the whole of Loyc) will be designed primar
 
 Hopefully this doesn't mean SIL won't be useful for dynamically-typed languages; but apart from Javascript (whose importance is a "force of nature"), I don't want to focus my energy on dynamic languages because I value high runtime performance and compilers that catch bugs before I run the program. I realize that dynamic languages may have features that static languages usually don't have, like attaching arbitrary attributes to an object at runtime, but I think that those kinds of features could be integrated into a statically-typed language as well.
 
-Note: I recently learned about [http://julialang.org/ Julia] which is an insightful re-imagining of what a dynamic language should be. Although fairly dynamic, it is designed specifically for high performance (albeit with high memory usage) and also offers some degree of static typing. I look forward to using Julia some time soon, and I look forward to learning about how well its new paradigm works in practice.
+Note: I recently learned about [Julia](http://julialang.org/) which is an insightful re-imagining of what a dynamic language should be. Although fairly dynamic, it is designed specifically for high performance (albeit with high memory usage) and also offers some degree of static typing. I look forward to using Julia some time soon, and I look forward to learning about how well its new paradigm works in practice.
 
-I'm planning to use [[Ecs|EC#]] as a starting point for the semantics of SIL. This means that SIL will use the rules of EC# when there is no reason _not_ to use those rules (it should be noted that some limitations remain in EC# that were inherited from C#, and I'll try to avoid all flaws that I am aware of). This will be another source of bias, but I hope it will also be a source of strength. Many programmers are already familiar with C- or Java, and since EC# is just C# with design tweaks and extra features, people that know C- or Java should easily grasp SIL. By anchoring SIL's "defaults" to one language, newcomers can have some idea what to expect from it. This should promote participation, avoid confusion, and accelerate development. Please note that the semantics of EC# itself are not entirely defined yet, and I am open to your ideas.
+I'm planning to use [EC#]() as a starting point for the semantics of SIL. This means that SIL will use the rules of EC# when there is no reason _not_ to use those rules (it should be noted that some limitations remain in EC# that were inherited from C#, and I'll try to avoid all flaws that I am aware of). This will be another source of bias, but I hope it will also be a source of strength. Many programmers are already familiar with C- or Java, and since EC# is just C# with design tweaks and extra features, people that know C- or Java should easily grasp SIL. By anchoring SIL's "defaults" to one language, newcomers can have some idea what to expect from it. This should promote participation, avoid confusion, and accelerate development. Please note that the semantics of EC# itself are not entirely defined yet, and I am open to your ideas.
 
 ## SIL's type system ##
 
@@ -79,7 +79,7 @@ People may want different kinds of code conversion in different circumstances. W
     template<class T>
     T Add(T a, T b) { return a + b; }
 
-Generally the only way to convert it to C- faithfully will be to expand all of the instantiated templates. But a "surface syntax" converter would simply output this as
+Generally the only way to convert it to C# faithfully will be to expand all of the instantiated templates. But a "surface syntax" converter would simply output this as
 
     public static T Add<T>(T a, T b) { return a + b; }
 

@@ -1,3 +1,5 @@
+TODO: review and revise these ideas.
+
 "Standard Imperative Language" (SIL) is the concept of a medium-level language built out of Loyc trees in a standarized way. "Standard Imperative Language" would be something close to C++ and C#, and it would serve as an intermediate representation between two different programming languages. It would also serve as the starting point for writing back-ends.
 
 [[SIL.png]]
